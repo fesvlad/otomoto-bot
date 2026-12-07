@@ -2401,6 +2401,13 @@
 105900,
 "2026-11-11"
 ],
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6icgd7.html": [
+"seria-3",
+2020,
+130000,
+96000,
+"2026-12-07"
+],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6icigc.html": [
 "seria-3",
 2021,
@@ -2958,7 +2965,7 @@
 "seria-3",
 2023,
 30900,
-124900,
+120000,
 "2026-12-07"
 ],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ijcgo.html": [
@@ -4260,6 +4267,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ibeig.html": 106200,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ibimc.html": 79400,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ibq7h.html": 105900,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6icgd7.html": 96000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6icigc.html": 115000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6idkqw.html": 110900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6idsk9.html": 102000,
@@ -4518,7 +4526,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ihdfq.html": 84900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ikbks.html": 118900
 },
-"last_full_scan": "2026-12-07T19:04+00:00"
+"last_full_scan": "2026-12-07T20:04+00:00"
 }
 },
 "version": 2
