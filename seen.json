@@ -3220,6 +3220,13 @@
 102350,
 "2026-12-09"
 ],
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikbkf.html": [
+"seria-3",
+2023,
+53021,
+122378,
+"2026-12-09"
+],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikbz0.html": [
 "seria-3",
 2023,
@@ -3864,6 +3871,13 @@
 116000,
 "2026-12-09"
 ],
+"www.otomoto.pl/osobowe/oferta/bmw-seria-4-id6im22x.html": [
+"seria-4",
+2018,
+73186,
+76000,
+"2026-12-09"
+],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-id6im2bd.html": [
 "seria-4",
 2023,
@@ -4463,6 +4477,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikada.html": 98900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikb1s.html": 104900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikbjg.html": 102350,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikbkf.html": 122378,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikbz0.html": 113899,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikccz.html": 99900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikcle.html": 95900,
@@ -4565,12 +4580,13 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-id6ikrxn.html": 84500,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-id6ikuyc.html": 119000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-id6ilwe3.html": 116000,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-4-id6im22x.html": 76000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-id6im2bd.html": 83000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-id6im2mn.html": 99000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ihdfq.html": 84900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ikbks.html": 118900
 },
-"last_full_scan": "2026-12-09T14:04+00:00"
+"last_full_scan": "2026-12-09T15:04+00:00"
 }
 },
 "version": 2
