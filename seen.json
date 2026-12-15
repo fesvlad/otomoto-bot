@@ -900,7 +900,7 @@
 "a3-sportback",
 2022,
 92907,
-82899,
+77899,
 "2026-12-15"
 ],
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikcq0.html": [
@@ -3378,7 +3378,7 @@
 "seria-3",
 2021,
 56104,
-99899,
+95899,
 "2026-12-15"
 ],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iktjy.html": [
@@ -3498,6 +3498,13 @@
 2021,
 134430,
 85900,
+"2026-12-15"
+],
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iladz.html": [
+"seria-3",
+2023,
+62527,
+120899,
 "2026-12-15"
 ],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ilape.html": [
@@ -4181,7 +4188,7 @@
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ik808.html": 124999,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikb6g.html": 109900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikbff.html": 80000,
-"www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikbfm.html": 82899,
+"www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikbfm.html": 77899,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikcq0.html": 79900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikdac.html": 95900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikdcb.html": 95900,
@@ -4659,7 +4666,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikqtj.html": 109900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikqw6.html": 119900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikqye.html": 85000,
-"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iksmo.html": 99899,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iksmo.html": 95899,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iktjy.html": 102890,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iku3x.html": 90000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ikv6z.html": 79900,
@@ -4677,6 +4684,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6il2rf.html": 89000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6il3va.html": 119999,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6il8qe.html": 85900,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iladz.html": 120899,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ilape.html": 93900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ilb7m.html": 117000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ilbbw.html": 93308,
@@ -4765,7 +4773,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ihdfq.html": 84900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ikbks.html": 118900
 },
-"last_full_scan": "2026-12-15T13:06+00:00"
+"last_full_scan": "2026-12-15T14:06+00:00"
 }
 },
 "version": 2
