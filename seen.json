@@ -956,7 +956,7 @@
 "a3-sportback",
 2023,
 77000,
-86700,
+84900,
 "2026-12-16"
 ],
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikieh.html": [
@@ -1694,6 +1694,13 @@
 75000,
 "2026-12-16"
 ],
+"www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6i7xrj.html": [
+"a5-sportback",
+2021,
+29000,
+99000,
+"2026-12-16"
+],
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6ii4rs.html": [
 "a5-sportback",
 2024,
@@ -2121,6 +2128,13 @@
 92000,
 "2026-12-16"
 ],
+"www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ik5i5.html": [
+"seria-2",
+2025,
+6820,
+119900,
+"2026-12-16"
+],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ik5vn.html": [
 "seria-2",
 2021,
@@ -2148,6 +2162,13 @@
 48800,
 65900,
 "2026-11-27"
+],
+"www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikbvl.html": [
+"seria-2",
+2025,
+9419,
+124900,
+"2026-12-16"
 ],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikbzz.html": [
 "seria-2",
@@ -2239,6 +2260,13 @@
 42562,
 120000,
 "2026-12-15"
+],
+"www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikxoc.html": [
+"seria-2",
+2025,
+8226,
+124900,
+"2026-12-16"
 ],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikxqq.html": [
 "seria-2",
@@ -4313,6 +4341,7 @@
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-id6imhlj.html": 119900,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-id6imiju.html": 85000,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-id6immcc.html": 75000,
+"www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6i7xrj.html": 99000,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6ibibg.html": 114000,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6iguei.html": 89500,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6ii4rs.html": 124000,
@@ -4410,10 +4439,12 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ijzys.html": 84900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ik0rl.html": 79900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ik5er.html": 92000,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ik5i5.html": 119900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ik5vn.html": 86100,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ik7vd.html": 117500,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ik9xg.html": 123000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikbjy.html": 65900,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikbvl.html": 124900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikbzz.html": 125000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikdmz.html": 77490,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikfb2.html": 84999,
@@ -4427,6 +4458,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikuqa.html": 95900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikvnx.html": 83000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikwbi.html": 120000,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikxoc.html": 124900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikxqq.html": 94900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6ikyfb.html": 83900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-2-id6il1rd.html": 117900,
@@ -4770,7 +4802,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ihdfq.html": 84900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ikbks.html": 118900
 },
-"last_full_scan": "2026-12-16T10:06+00:00"
+"last_full_scan": "2026-12-16T11:06+00:00"
 }
 },
 "version": 2
