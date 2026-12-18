@@ -123,7 +123,7 @@
 "a3-limousine",
 2022,
 49061,
-114900,
+114850,
 "2026-12-18"
 ],
 "www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6iiicj.html": [
@@ -1082,7 +1082,7 @@
 "a3-sportback",
 2025,
 8243,
-114999,
+111999,
 "2026-12-18"
 ],
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6imafu.html": [
@@ -1489,7 +1489,7 @@
 2020,
 67000,
 91999,
-"2026-12-07"
+"2026-12-18"
 ],
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-id6ijp8b.html": [
 "a5-sportback",
@@ -2483,6 +2483,13 @@
 2023,
 115505,
 105900,
+"2026-12-18"
+],
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ie3dy.html": [
+"seria-3",
+2021,
+102167,
+75400,
 "2026-12-18"
 ],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iesks.html": [
@@ -4241,7 +4248,7 @@
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6im2qb.html": 87900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6im3ch.html": 75900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6im4hc.html": 79800,
-"www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6im7cx.html": 116999,
+"www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6im7cx.html": 111999,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6imafu.html": 114900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6imcj5.html": 93500,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6imct4.html": 89900,
@@ -4518,6 +4525,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6idsk9.html": 102000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6idz6v.html": 105900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6idzyp.html": 116000,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ie3dy.html": 75400,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6ieoia.html": 76900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iesks.html": 112900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6iex7l.html": 105900,
@@ -4823,7 +4831,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ihdfq.html": 84900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ikbks.html": 118900
 },
-"last_full_scan": "2026-12-18T10:06+00:00"
+"last_full_scan": "2026-12-18T11:06+00:00"
 }
 },
 "version": 2
