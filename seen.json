@@ -889,6 +889,13 @@
 79900,
 "2026-11-22"
 ],
+"www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikcqk.html": [
+"a3-sportback",
+2026,
+5,
+108817,
+"2026-12-18"
+],
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikdac.html": [
 "a3-sportback",
 2024,
@@ -1684,7 +1691,7 @@
 "a5-sportback",
 2021,
 29000,
-79900,
+75900,
 "2026-12-18"
 ],
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6ii4rs.html": [
@@ -4228,6 +4235,7 @@
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikbff.html": 80000,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikbfm.html": 77899,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikcq0.html": 79900,
+"www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikcqk.html": 108817,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikdac.html": 95900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikdcb.html": 95900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-sportback-id6ikefd.html": 113775,
@@ -4362,7 +4370,7 @@
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-id6imhlj.html": 119900,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-id6imiju.html": 85000,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-id6immcc.html": 75000,
-"www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6i7xrj.html": 79900,
+"www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6i7xrj.html": 75900,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6ibibg.html": 114000,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6iguei.html": 89500,
 "www.otomoto.pl/osobowe/oferta/audi-a5-sportback-olx_id6ii4rs.html": 124000,
@@ -4839,7 +4847,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ihdfq.html": 84900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ikbks.html": 118900
 },
-"last_full_scan": "2026-12-18T11:06+00:00"
+"last_full_scan": "2026-12-18T12:06+00:00"
 }
 },
 "version": 2
