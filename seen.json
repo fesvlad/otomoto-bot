@@ -133,6 +133,13 @@
 99900,
 "2026-12-11"
 ],
+"www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6ijlrm.html": [
+"a3-limousine",
+2025,
+12226,
+122800,
+"2026-12-29"
+],
 "www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6ijqko.html": [
 "a3-limousine",
 2020,
@@ -3210,7 +3217,7 @@
 "seria-3",
 2022,
 90000,
-100000,
+105000,
 "2026-12-29"
 ],
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6im2k6.html": [
@@ -3832,6 +3839,7 @@
 "www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6ijapw.html": 89900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6ijcyz.html": 90000,
 "www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6ijfbw.html": 102000,
+"www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6ijlrm.html": 122800,
 "www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6ijqko.html": 95000,
 "www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6ijvdk.html": 89900,
 "www.otomoto.pl/osobowe/oferta/audi-a3-limousine-id6ijxdo.html": 99000,
@@ -4514,7 +4522,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6im13q.html": 75000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6im16m.html": 105000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6im1bp.html": 124900,
-"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6im1xg.html": 102000,
+"www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6im1xg.html": 105000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6im2k6.html": 95000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6im3ea.html": 79000,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-3-id6im3i2.html": 84999,
@@ -4616,7 +4624,7 @@
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ihdfq.html": 84900,
 "www.otomoto.pl/osobowe/oferta/bmw-seria-4-olx_id6ikbks.html": 118900
 },
-"last_full_scan": "2026-12-29T10:06+00:00"
+"last_full_scan": "2026-12-29T11:06+00:00"
 }
 },
 "version": 2
